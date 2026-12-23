@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <pattern id="hz" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#f2a900"/>
+      <rect width="4" height="8" fill="#ffc933"/>
+    </pattern>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#hz)"/>
+  <text x="16" y="23" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#16202c">С</text>
+</svg>

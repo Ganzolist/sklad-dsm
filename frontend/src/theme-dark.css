@@ -1,0 +1,59 @@
+/* =====================================================================
+   Тёмная тема. Включается атрибутом <html data-theme="dark"> (см. theme.js).
+   Почти всё задаётся переменными из style.css, ниже — только места,
+   где в светлой теме цвет прописан напрямую.
+   ===================================================================== */
+
+[data-theme="dark"] {
+  --bg: #0e141c;
+  --panel: #17202b;
+  --side: #0a0f16;
+  --side-2: #111a24;
+  --text: #e6ebf2;
+  --muted: #93a0b1;
+  --line: #263241;
+  --ok: #4ad49b;
+  --ok-bg: rgba(74, 212, 155, .13);
+  --warn: #f5c04a;
+  --warn-bg: rgba(245, 192, 74, .14);
+  --danger: #ff7b7b;
+  --danger-bg: rgba(255, 123, 123, .13);
+  --out: #8eaaff;
+  --out-bg: rgba(142, 170, 255, .14);
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 6px 20px rgba(0, 0, 0, .25);
+  --field: #111923;
+  --field-border: #2c394a;
+  color-scheme: dark; /* тёмные полосы прокрутки и системные элементы */
+}
+
+/* :where — нулевая специфичность: красим только обычные ссылки, а не меню и логотип */
+:where([data-theme="dark"]) a { color: #8cc0ff; }
+
+[data-theme="dark"] .btn-ghost { background: #243040; color: var(--text); }
+/* зелёный и синий в тёмной теме светлее — белый текст на них плохо читается */
+[data-theme="dark"] :is(.btn-ok, .btn-out) { color: #0b1220; }
+[data-theme="dark"] .icon-btn { background: #1d2733; color: var(--text); }
+[data-theme="dark"] .icon-btn:hover { background: #243040; }
+[data-theme="dark"] .icon-btn.in { color: var(--ok); }
+[data-theme="dark"] .icon-btn.out { color: var(--out); }
+
+[data-theme="dark"] :is(input, select) { background-color: var(--field); border-color: var(--field-border); }
+[data-theme="dark"] :is(input, select):focus { border-color: var(--accent); }
+[data-theme="dark"] input:disabled { background-color: #151d27; }
+[data-theme="dark"] select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2393a0b1' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+[data-theme="dark"] select:focus {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23f2a900' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+[data-theme="dark"] input[type="checkbox"] { accent-color: var(--accent); }
+
+[data-theme="dark"] .table tbody tr:hover { background: rgba(255, 255, 255, .03); }
+[data-theme="dark"] .bar { background: #243040; }
+[data-theme="dark"] .stat-accent { background: linear-gradient(135deg, #1e2a38, #243447); }
+[data-theme="dark"] .flash-ok { color: var(--ok); }
+[data-theme="dark"] .flash-error { color: var(--danger); }
+[data-theme="dark"] .dialog { background: var(--panel); color: var(--text); }
+[data-theme="dark"] .dialog::backdrop { background: rgba(0, 0, 0, .6); }
+[data-theme="dark"] .pass-rules { background: var(--field); }
+[data-theme="dark"] .captcha img { border-color: var(--field-border); }
